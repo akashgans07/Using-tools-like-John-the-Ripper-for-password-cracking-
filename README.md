@@ -1,4 +1,6 @@
-# Using-tools-like-John-the-Ripper-for-password-cracking
+# Ex 07 Using tools like John the Ripper for password cracking
+## Developed by : Akash G
+## Register No. : 212224100004
 ## AIM:
 To crack password hashes using John the Ripper in Kali Linux.
 ## REQUIREMENTS:
@@ -54,11 +56,17 @@ john --show myhashes.txt
 4. **Password Recovery** – Successfully cracked passwords are displayed.
 
 ## OUTPUT:
-Cracked Passwords from Hash File
+
+
+### Cracked Passwords from Hash File
+
+
 
 <img width="942" height="536" alt="image" src="https://github.com/user-attachments/assets/2ba09de1-e9b5-4494-89e3-5495e518b1da" />
 
-Create a txt file
+
+
+### Create a txt file
 
 
 <img width="516" height="328" alt="image" src="https://github.com/user-attachments/assets/e4ac9eac-96eb-457c-93e5-05141848b979" />
@@ -67,25 +75,29 @@ Create a txt file
 
 <img width="670" height="512" alt="image" src="https://github.com/user-attachments/assets/d007b647-e62a-4bc4-a8f1-af6f56c35a8d" />
 
-Create a Password-Protected ZIP File
+
+
+### Create a Password-Protected ZIP File
 
 
 <img width="385" height="245" alt="image" src="https://github.com/user-attachments/assets/b678a9fe-100d-46c9-b799-6c11a2c58dfa" />
 
-Open John-The-Ripper Tool
+
+### Open John-The-Ripper Tool
 
 
 <img width="506" height="295" alt="image" src="https://github.com/user-attachments/assets/08fb8e80-a8d8-44d2-b809-c7722b1d508c" />
 
 <img width="1287" height="221" alt="image" src="https://github.com/user-attachments/assets/39dfdae9-244b-4ee5-8611-0075fb7e3158" />
 
-Generate Hash Using zip2john
+
+### Generate Hash Using zip2john
 
 
 <img width="1100" height="69" alt="image" src="https://github.com/user-attachments/assets/dd189566-ce14-41b1-909a-1d432ecbf020" />
 
 
-cat hash.txt
+### cat hash.txt
 
 
 <img width="1760" height="64" alt="image" src="https://github.com/user-attachments/assets/655f3334-1484-4f0e-abe8-6c0481410d2c" />
@@ -94,5 +106,6 @@ cat hash.txt
 
 
 ## RESULT:
+
 The password hashes were successfully cracked using John the Ripper.
 
