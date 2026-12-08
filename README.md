@@ -1,4 +1,4 @@
-# Ex 06 - Using tools like John the Ripper for password cracking
+# Ex 07 - Using tools like John the Ripper for password cracking
 ## Akash G 212224100004
 ## AIM:
 To crack password hashes using John the Ripper in Kali Linux.
